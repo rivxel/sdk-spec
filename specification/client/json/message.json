@@ -1,0 +1,8 @@
+{
+  "jsonrpc": "2.0",
+  "method": "spawn",
+  "params": {
+    "uuid": "1234",
+    "message": "Hello"
+  }
+}
